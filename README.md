@@ -33,10 +33,9 @@
 
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
-| [**Gone-Phishing**](https://github.com/brian-zhg/Gone-Phishing) | Phishing detection app built with a team of four through CUNY Tech Prep. Checks URLs and emails against a database of 700,000+ known malicious entries. | `TypeScript` `Next.js` `PostgreSQL` `Prisma` `REST APIs` |
-| [**Pindrop.Tech**](https://github.com/brian-zhg/Pindrop.Tech) | Built at HenHacks. Uses AI image recognition to identify landmarks from a photo and show you where they are on a map. | `JavaScript` `Gemini API` `Google Maps API` |
-| [**E-Paper Calendar**](https://github.com/brian-zhg/E-Paper-Calendar) | ESP32-powered e-paper display that pulls in Google Calendar events and weather for a compact, always-on dashboard. | `C++` `ESP32` `OAuth 2.0` `Google Calendar API` |
-| [**LockedIn**](https://github.com/brian-zhg/LockedIn) | Chrome extension that helps you stay focused and cut down on distractions while browsing. | `JavaScript` `HTML` `CSS` `Chrome Extensions API` |
+| [**Gone-Phishing**](https://gone-phishing.happybay-733dee2c.northcentralus.azurecontainerapps.io/urlChecker) | Phishing detection app built with a team of four through CUNY Tech Prep. Checks URLs and emails against a database of 700,000+ known malicious entries. | `TypeScript` `Next.js` `PostgreSQL` `Prisma` `REST APIs` |
+| [**E-Paper Calendar**]([https://github.com/brian-zhg/E-Paper-Calendar](https://github.com/Brian-Zhg/E-Paper-Project)) | ESP32-powered e-paper display that pulls in Google Calendar events and weather for a compact, always-on dashboard. | `C++` `ESP32` `OAuth 2.0` `Google Calendar API` |
+| [**LockedIn**](https://chromewebstore.google.com/detail/lockedin-%E2%80%94-website-blocke/lkncbmllphbkdjkgbjgfcajcfbnmmlle) | Chrome extension that helps you stay focused and cut down on distractions while browsing. | `JavaScript` `HTML` `CSS` `Chrome Extensions API` |
 
 ## 📊 GitHub Stats
 
